@@ -1,8 +1,10 @@
 {
+  "id": "./index.html",
   "name": "إياد — سند الأستاذ (التسيير البيداغوجي الذكي)",
   "short_name": "إياد",
   "description": "تطبيق التسيير البيداغوجي الذكي والإدخال بالتصوير إلى الرقمنة",
   "start_url": "./index.html",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#03151d",
   "theme_color": "#064e3b",
@@ -10,16 +12,28 @@
   "lang": "ar",
   "icons": [
     {
-      "src": "icons/icon-192.png",
+      "src": "icons/icon-192.png?v=3",
       "sizes": "192x192",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
     },
     {
-      "src": "icons/icon-512.png",
+      "src": "icons/icon-192.png?v=3",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/icon-512.png?v=3",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png?v=3",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }
